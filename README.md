@@ -8,6 +8,7 @@ Malware analysis, reverse engineering, threat intelligence and detection researc
 
 | Post | Category | Type | Date |
 |------|----------|------|------|
+| [Patched in Name Only](https://blackxero1.github.io/0X1/reverse-engineering/cve-2026-41089-incomplete-patch.html) | Reverse Engineering · Windows Internals | Research | 2026-11-30 |
 | [From Click to C2](https://blackxero1.github.io/0X1/malware-analysis/from-click-to-c2.html) | Malware Analysis · ClickFix | Deep Dive | 2026-11-26 |
 | [Born in the Kernel](https://blackxero1.github.io/0X1/malware-analysis/born-in-the-kernel.html) | Malware Analysis · BYOVD | Deep Dive | 2026-11-26 |
 | [The Loader Is the Malware](https://blackxero1.github.io/0X1/malware-analysis/loader-is-the-malware.html) | Malware Analysis · DLL Side-Loading | Deep Dive | 2026-11-23 |

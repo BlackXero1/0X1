@@ -190,6 +190,24 @@ footer a{color:var(--accent)}
     </div>
 
     <div class="post-grid" id="grid">
+      <article class="post-card" data-cat="re">
+        <div class="post-card-top">
+          <div class="post-eyebrow">Reverse Engineering · Windows Internals</div>
+          <h3 class="post-title">Patched in Name Only</h3>
+          <p class="post-desc">I diffed netlogon.dll across the CVE-2026-41089 fix. The old copy routine is still there, still called from 8 places, behind a feature flag. Then I tried to crash a DC with it and couldn't.</p>
+          <div class="post-tags">
+            <span class="tag tag-warn">CVE-2026-41089</span>
+            <span class="tag tag-warn">Incomplete Patch</span>
+            <span class="tag tag-note">Binary Diff</span>
+            <span class="tag tag-note">IDA Pro</span>
+          </div>
+        </div>
+        <div class="post-card-foot">
+          <span class="post-date"><span class="post-type">Research</span> · 2026-11-30</span>
+          <a href="/0X1/reverse-engineering/cve-2026-41089-incomplete-patch.html" class="post-read">Read</a>
+        </div>
+      </article>
+
       <article class="post-card" data-cat="malware">
         <div class="post-card-top">
           <div class="post-eyebrow">Malware Analysis · ClickFix</div>
